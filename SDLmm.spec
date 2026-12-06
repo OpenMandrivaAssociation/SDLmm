@@ -52,8 +52,8 @@ applications which will use SDLmm, the C++ interface to SDL.
 
 %prep
 %setup -q
-%patch0 -p1 -b .underquoted
-%patch1 -p0 -b .link
+%patch 0 -p1 -b .underquoted
+%patch 1 -p0 -b .link
 
 %build
 %configure2_5x --disable-static
